@@ -12,6 +12,10 @@ published: true
 
 https://zenn.dev/uhyo/articles/react-profession-bench-19
 
+次回の記事はこちらです。
+
+https://zenn.dev/uhyo/articles/react-profession-bench-21
+
 ## 結果
 
 前回の順位表にHaiku 5.5を加えました。なお、Haiku 5.5は他のモデルと同様にeffortをサポートしているため、今回はhighとmaxで計測しています。
