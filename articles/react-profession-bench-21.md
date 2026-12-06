@@ -2,7 +2,7 @@
 title: "Terraさん何しに来たの？　シーズン2（React習熟度ベンチマーク）"
 emoji: "🌍"
 type: "idea" # tech: 技術記事 / idea: アイデア
-topics: ["react", "claudecode"]
+topics: ["react", "codex"]
 published: true
 ---
 
@@ -13,6 +13,10 @@ published: true
 前回の記事はこちらです。
 
 https://zenn.dev/uhyo/articles/react-profession-bench-20
+
+次回の記事はこちらです。
+
+https://zenn.dev/uhyo/articles/react-profession-bench-22
 
 ## 結果
 
